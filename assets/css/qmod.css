@@ -1,5 +1,4 @@
-/* QuoteMedia QMod styles for Rent X Residential (WMID 134399, IMP-3574).
-   Supplied by QuoteMedia; site-specific overrides at the end. */
+
 
 :root {
   --rx-navy: #0B1D3A; --rx-navy-2: #15335F; --rx-ink: #0F1A2E; --rx-muted: #5A6478;
@@ -27,7 +26,7 @@
 }
 .qmod-ui-tool { font-family: var(--QMOD-font-family); color: var(--QMOD-primary-text); }
 
-/* ---------- Detailed Quote ---------- */
+
 .rx-quote-top { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; font-family: var(--QMOD-font-family); }
 .rx-quote-top[hidden] { display: none; }
 .rx-quote-ticker { background: var(--rx-red); border-radius: 8px; padding: 8px 12px; font-size: 15px; font-weight: 700; line-height: 1; letter-spacing: .02em; color: #FFFFFF; }
@@ -63,7 +62,7 @@
 .qmod-detailedquote .qmod-entline .qmod-ent-item:has([rv-html^="data.entitlement"]), .qmod-detailedquote .qmod-entline .qmod-ent-item:has([rv-html^="tplLang.marketclosed"]) { margin-left: -8px; }
 @media (max-width: 760px) { .qmod-detailedquote .qmod-quotehead .qmod-mkt-hours .qmod-mkt-top .qmod-last { font-size: 40px; } }
 
-/* ---------- Interactive Chart ---------- */
+
 .qmod-simplechart.qmod-ui-tool h2.qmod-heading { display: flex; justify-content: flex-end; min-height: 0; margin: 0 0 4px; padding: 0; background: none; font-size: 0; }
 .qmod-simplechart .qmod-fullscreen-btn { font-family: var(--QMOD-font-family); font-size: 13.5px; color: var(--rx-muted); }
 .qmod-simplechart .qmod-fullscreen-btn:hover, .qmod-simplechart .qmod-fullscreen-btn:focus { color: var(--rx-red); }
@@ -81,7 +80,7 @@
 .qmod-simplechart .qmod-main-chart { border: 1px solid var(--rx-line); border-radius: 12px; background: #FBFCFE; overflow: hidden; }
 .qmod-simplechart .highcharts-container text { font-family: var(--QMOD-font-family) !important; }
 
-/* ---------- Filings (SEDAR+) ---------- */
+
 .qmod-sec-filings .qmod-quotehead { display: none; }
 .qmod-sec-filings .qmod-block-wrapper { background: transparent; }
 .qmod-sec-filings.qmod-ui-tool h2.qmod-heading { margin: 0 0 18px; padding: 0; background: none; font-family: var(--qmods-headline-font-family); font-size: var(--qmods-headline-h2-font-size); font-weight: var(--qmods-headline-font-weight); line-height: 1.15; letter-spacing: var(--qmods-headline-letter-spacing); color: var(--qmods-headline-color); }
@@ -107,7 +106,7 @@
 .qmod-sec-filings .qmod-pager-cont .qmod-pager-item.qmod-pager-dots { border-color: transparent; background: transparent; }
 .qmod-sec-filings .qmod-pager-cont .qmod-pager-item.qmod-pager-active, .qmod-sec-filings .qmod-pager-cont .qmod-pager-item.qmod-pager-active:hover { border-color: var(--rx-red); background: var(--rx-red); color: #FFFFFF; }
 
-/* ---------- Full News Summary ---------- */
+
 .qmod-fullnews .qmod-quotehead { display: none; }
 .qmod-fullnews .qmod-block-wrapper, .qmod-fullnews .qmod-news-list { background: transparent; }
 .qmod-fullnews.qmod-ui-tool h2.qmod-heading { margin: 0 0 18px; padding: 0; background: none; font-family: var(--qmods-headline-font-family); font-size: var(--qmods-headline-h2-font-size); font-weight: var(--qmods-headline-font-weight); line-height: 1.15; letter-spacing: var(--qmods-headline-letter-spacing); color: var(--qmods-headline-color); }
@@ -144,11 +143,11 @@
 .qmod-fullnews .qmod-ui-modal .qmod-story a { color: var(--rx-red); }
 .qmod-fullnews .qmod-ui-modal .qmod-story-source { font-size: 13px; color: var(--rx-muted); }
 
-/* ---------- Site overrides ---------- */
-/* Each module sits in a card that already has its own title */
+
+
 .qmod-sec-filings.qmod-ui-tool h2.qmod-heading,
 .qmod-fullnews.qmod-ui-tool h2.qmod-heading { display: none; }
-/* Wide quote bar on the Stock Information page: four stats across */
+
 @media (min-width: 961px) {
   .ir-quote-wide .qmod-detailedquote .qmod-quotegrid-table { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
